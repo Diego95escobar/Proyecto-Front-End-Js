@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mi Sitio Web</title>
+        <link rel="icon" type="image/png" href="./Icon/logo.png">
+        <link rel="stylesheet" href="./styles.css">
+        <style>@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');</style>
+    </head>
+
+    <body>
+        <!-------------------------- HEADER --------------------------------------->
+        <header>
+            <nav class="menu">
+                <div>
+                    <a href="./index.html"><img class="logo" src="./Icon/logo.png" alt="Logo de la empresa" width="100" height="100"></a>
+                </div>
+                <div>
+                    <ul class="lista">
+                        <li><a href="./index.html">Inicio</a></li>
+                        <li><a href="./nosotros.html">Acerca de nosotros</a></li>
+                        <li><a href="./productos.html">Productos</a></li>
+                        <li><a href="./contacto.html">Contacto</a></li>
+                        <li><a href="./reseñas.html">Reseñas</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <form class="buscador" action="./productos.html" method="get">
+                        <input class="input_buscador" type="text" name="query" placeholder="Buscar productos...">
+                        <button class="boton_buscador" type="submit">Buscar</button>
+                    </form>
+                </div>
+                </div>
+                    <img class="carrito" src="./Icon/carrito-de-compras.png" alt="Carrito de compras" width="40" height="40">
+                </div>
+            </nav>
+        </header>
+        <main>
+            <section class="opiniones">
+                <section class="opiniones-intro">
+                    <h2>Lo que dicen nuestros clientes</h2>
+                    <p class="subtitulo">La satisfacción de quienes nos eligen es nuestra mayor prioridad.</p>
+                    
+                    <div class="metricas-satisfaccion">
+                        <div class="metrica">
+                            <span class="numero">4.9 / 5</span>
+                            <span class="estrellas">★★★★★</span>
+                            <span class="etiqueta">Calificación promedio</span>
+                        </div>
+                        <div class="metrica">
+                            <span class="numero">+98%</span>
+                            <span class="etiqueta">Clientes satisfechos</span>
+                        </div>
+                        <div class="metrica">
+                            <span class="numero">+1,500</span>
+                            <span class="etiqueta">Licencias activadas</span>
+                        </div>
+                    </div>
+                </section>
+                <section class="resena-destacada-container">
+                    <h3>Opinión Destacada</h3>
+                    <article class="card-destacada" id="destacada">
+                        <img id="destacada-img" src="./img/images.png.jpg" alt="Foto" width="120" height="120">
+                        <div class="destacada-info">
+                            <div class="estrellas">★★★★★</div>
+                            <h4 id="destacada-nombre">Javier</h4>
+                            <p id="destacada-texto">"Fascinado por todo. La licencia funcionó de veras, y estoy por comprar 4 más para toda mi familia. La verdad satisfecho con todo."</p>
+                        </div>
+                    </article>
+                </section>
+                <section class="resenas-selector-container">
+                    <h3>Otras experiencias de clientes</h3>
+                    <p class="instruccion">Haz clic en cualquier reseña para destacarla:</p>
+                    
+                    <div class="grid_reseñas">
+                        <article class="card_opinion activa" onclick="seleccionarResena(this)">
+                            <img src="./img/images.png.jpg" alt="Foto" width="80" height="80">
+                            <div class="opinion-preview">
+                                <h4>Martiniano</h4>
+                                <p class="texto-corto">"Fascinado por todo. La licencia funcionó de veras..."</p>
+                                <span class="opinion-completa" hidden>"Fascinado por todo. La licencia funcionó de veras, y estoy por comprar 4 más para toda mi familia. La verdad satisfecho con todo."</span>
+                            </div>
+                        </article>
+
+                        <article class="card_opinion" onclick="seleccionarResena(this)">
+                            <img src="./img/images.png.jpg" alt="Foto" width="80" height="80">
+                            <div class="opinion-preview">
+                                <h4>María</h4>
+                                <p class="texto-corto">"Excelente atención al cliente y soporte rápido..."</p>
+                                <span class="opinion-completa" hidden>"Excelente atención al cliente y soporte rápido. Tuve un problema al activar pero me ayudaron en menos de 5 minutos."</span>
+                            </div>
+                        </article>
+
+                        <article class="card_opinion" onclick="seleccionarResena(this)">
+                            <img src="./img/images.png.jpg" alt="Foto" width="80" height="80">
+                            <div class="opinion-preview">
+                                <h4>Carlos</h4>
+                                <p class="texto-corto">"Muy buena experiencia, 100% recomendable..."</p>
+                                <span class="opinion-completa" hidden>"Muy buena experiencia, 100% recomendable. El proceso fue instantáneo y los precios son muy competitivos."</span>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </section>
+        </main>
+        <!------------------------- FOOTER ----------------------------------->
+        <footer class="pie">
+
+            <div class="contenido_pie">
+                <!----- Mapa de ubicación y contacto ----->
+                <section class="ubication">
+                    <h3>Ubicación y Contacto</h3>
+                    <div style="background-color: #f0f0f0; width: 100%; height: 200px; display: flex; flex-direction: column; justify-content: center; align-items: center; border: 1px solid #ccc; margin-bottom: 15px; border-radius: 8px;">
+                    <p style="margin: 0; font-weight: bold; color: #333;">📍 Ver mapa interactivo</p>
+                    <p style="font-size: 12px; color: #666; margin: 5px 0 15px 0;">Haz clic abajo para abrir la ubicación exacta</p>
+                    <a href="https://www.google.com/maps/place/Teatro+Col%C3%B3n/@-34.601152,-58.3859027,17z/data=!3m2!4b1!5s0x95bccac6284ceaab:0x5562cbb7b6e050b6!4m6!3m5!1s0x95bccac630121623:0x53386f2ac88991a9!8m2!3d-34.601152!4d-58.3833278!16zL20vMGw2c3Y?entry=ttu&g_ep=EgoyMDI2MDkyOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" style="background-color: #4285F4; color: white; padding: 10px 20px; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 14px;">Abrir en Google Maps</a>
+                    </div>
+                    <p>Dirección: Cerrito 628, CABA</p>
+                    <p>Horario: Lunes a Viernes 9:00 - 18:00</p>
+                    <p>WhatsApp: +54 11 1234-5678</p>
+                </section>
+
+                <section class="enlaces">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="./index.html">Inicio</a></li>
+                        <li><a href="./nosotros.html">Acerca de nosotros</a></li>
+                        <li><a href="./productos.html">Productos</a></li>
+                        <li><a href="./contacto.html">Contacto</a></li>
+                        <li><a href="./reseñas.html">Reseñas</a></li>
+                    </ul>
+                </section>
+
+                <!----- Redes sociales ----->
+                <section class="redes">
+                    <h3>Redes Sociales</h3>
+                    <div class="imagenes">
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"><img src="./Icon/facebook.png" alt="Facebook"></a> 
+                        <a href="https://www.instagram.com/?hl=es-la" target="_blank" rel="noopener noreferrer"><img src="./Icon/instagram.png" alt="Instagram"></a>
+                        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><img src="./Icon/youtube.png" alt="YouTube"></a>
+                    </div>
+                </section>
+            </div>
+            <!----- Derechos reservados ----->
+            <div> 
+                <p>© 2026 Mi Sitio Web. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+    </body>
+</html>
