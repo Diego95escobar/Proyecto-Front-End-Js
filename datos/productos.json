@@ -1,0 +1,23 @@
+[
+  {
+    "id": "windows-10",
+    "title": "Windows 10 Pro OEM",
+    "price": 1699,
+    "description": "Licencia de ejemplo para una PC.",
+    "image": "./Productos/Windows-10-Pro-OEM.png"
+  },
+  {
+    "id": "windows-11",
+    "title": "Windows 11 Pro",
+    "price": 2299,
+    "description": "Licencia de ejemplo para Windows 11.",
+    "image": "./img/software.svg"
+  },
+  {
+    "id": "office",
+    "title": "Office 2024 Hogar",
+    "price": 3499,
+    "description": "Paquete de aplicaciones de oficina para uso personal.",
+    "image": "./img/software.svg"
+  }
+]

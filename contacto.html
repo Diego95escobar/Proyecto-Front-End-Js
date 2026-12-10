@@ -1,112 +1,13 @@
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Mi Sitio Web</title>
-        <link rel="icon" type="image/png" href="./Icon/logo.png">
-        <link rel="stylesheet" href="./styles.css">
-        <style>@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');</style>
-    </head>
-
-    <body>
-        <!-------------------------- HEADER --------------------------------------->
-        <header>
-            <nav class="menu">
-                <div>
-                    <a href="./index.html"><img class="logo" src="./Icon/logo.png" alt="Logo de la empresa" width="100" height="100"></a>
-                </div>
-                <div>
-                    <ul class="lista">
-                        <li><a href="./index.html">Inicio</a></li>
-                        <li><a href="./nosotros.html">Acerca de nosotros</a></li>
-                        <li><a href="./productos.html">Productos</a></li>
-                        <li><a href="./contacto.html">Contacto</a></li>
-                        <li><a href="./reseñas.html">Reseñas</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <form class="buscador" action="./productos.html" method="get">
-                        <input class="input_buscador" type="text" name="query" placeholder="Buscar productos...">
-                        <button class="boton_buscador" type="submit">Buscar</button>
-                    </form>
-                </div>
-                </div>
-                    <img class="carrito" src="./Icon/carrito-de-compras.png" alt="Carrito de compras" width="40" height="40">
-                </div>
-            </nav>
-        </header>
-        <!------------------------- MAIN ----------------------------------->
-        <main>
-            <!------------------ FORMULARIO DE CONTACTO ------------------------->
-            <section class="formulario-container">
-                <h2>Contacto</h2>
-                <form action="https://formspree.io/f/maewgqow" method="POST">
-                    
-                    <div class="input-group">
-                        <label for="nombre">Nombre completo</label>
-                        <input type="text" id="nombre" name="name" placeholder="Ej. Juan Pérez" required>
-                    </div>
-
-                    <div class="input-group">
-                        <label for="email">Correo electrónico</label>
-                        <input type="email" id="email" name="_replyto" placeholder="ejemplo@correo.com" required>
-                    </div>
-
-                    <div class="input-group">
-                        <label for="mensaje">Mensaje</label>
-                        <textarea id="mensaje" name="message" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
-                    </div>
-
-                    <input type="hidden" name="_language" value="es">
-
-                    <button type="submit" class="btn-submit">Enviar mensaje</button>
-                </form>
-            </section>
-
-        </main>
-        <!------------------------- FOOTER ----------------------------------->
-        <footer class="pie">
-
-            <div class="contenido_pie">
-                <!----- Mapa de ubicación y contacto ----->
-                <section class="ubication">
-                    <h3>Ubicación y contacto</h3>
-                    <div style="background-color: #f0f0f0; width: 100%; height: 200px; display: flex; flex-direction: column; justify-content: center; align-items: center; border: 1px solid #ccc; margin-bottom: 15px; border-radius: 8px;">
-                    <p style="margin: 0; font-weight: bold; color: #333;">📍 Ver mapa interactivo</p>
-                    <p style="font-size: 12px; color: #666; margin: 5px 0 15px 0;">Haz clic abajo para abrir la ubicación exacta</p>
-                    <a href="https://www.google.com/maps/place/Teatro+Col%C3%B3n/@-34.601152,-58.3859027,17z/data=!3m2!4b1!5s0x95bccac6284ceaab:0x5562cbb7b6e050b6!4m6!3m5!1s0x95bccac630121623:0x53386f2ac88991a9!8m2!3d-34.601152!4d-58.3833278!16zL20vMGw2c3Y?entry=ttu&g_ep=EgoyMDI2MDkyOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" style="background-color: #4285F4; color: white; padding: 10px 20px; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 14px;">Abrir en Google Maps</a>
-                    </div>
-                    <p>Dirección: Cerrito 628, CABA</p>
-                    <p>Horario: Lunes a Viernes 9:00 - 18:00</p>
-                    <p>WhatsApp: +54 11 1234-5678</p>
-                </section>
-
-                <section class="enlaces">
-                    <h3>Enlaces Rápidos</h3>
-                    <ul>
-                        <li><a href="./index.html">Inicio</a></li>
-                        <li><a href="./nosotros.html">Acerca de nosotros</a></li>
-                        <li><a href="./productos.html">Productos</a></li>
-                        <li><a href="./contacto.html">Contacto</a></li>
-                        <li><a href="./reseñas.html">Reseñas</a></li>
-                    </ul>
-                </section>
-
-                <!----- Redes sociales ----->
-                <section class="redes">
-                    <h3>Redes Sociales</h3>
-                    <div class="imagenes">
-                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"><img src="./Icon/facebook.png" alt="Facebook"></a> 
-                        <a href="https://www.instagram.com/?hl=es-la" target="_blank" rel="noopener noreferrer"><img src="./Icon/instagram.png" alt="Instagram"></a>
-                        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><img src="./Icon/youtube.png" alt="YouTube"></a>
-                    </div>
-                </section>
-            </div>
-            <!----- Derechos reservados ----->
-            <div> 
-                <p>© 2026 Mi Sitio Web. Todos los derechos reservados.</p>
-            </div>
-        </footer>
-    </body>
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Catálogo de software</title>
+  <script>location.replace("./index.html" + location.search + "#contacto");</script>
+</head>
+<body>
+  <a href="./index.html#contacto">Ir a la sección del sitio</a>
+</body>
 </html>

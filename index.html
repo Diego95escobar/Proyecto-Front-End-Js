@@ -1,121 +1,144 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catálogo académico de licencias de software. Explorá productos y probá un carrito de compras interactivo.">
+  <title>Catálogo de software | Proyecto Front-End JS</title>
+  <link rel="icon" href="./Icon/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header" id="inicio">
+    <nav class="container site-nav" aria-label="Menú principal">
+      <a class="brand" href="#inicio">
+        <img src="./Icon/logo.png" alt="" width="42" height="42"> Licencias de software
+      </a>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#resenas">Reseñas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <button class="btn btn-outline-light" type="button" id="abrir-carrito">Carrito (<span id="contador">0</span>)</button>
+    </nav>
+  </header>
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Mi Sitio Web</title>
-        <link rel="icon" type="image/png" href="./Icon/logo.png">
-        <link rel="stylesheet" href="./styles.css">
-        <style>@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');</style>
-    </head>
+  <main id="contenido" tabindex="-1">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="container hero-layout">
+        <div>
+          <h1 id="titulo">Software para trabajar y estudiar</h1>
+          <p>Explorá el catálogo de licencias y probá una compra simulada.</p>
+          <a class="btn btn-primary" href="#productos">Ver productos</a>
+        </div>
+        <img class="hero-image" src="./Productos/Windows-10-Pro-OEM.png" width="320" height="320" alt="Caja de Windows 10 Pro">
+      </div>
+    </section>
 
-    <body>
-        <!-------------------------- HEADER --------------------------------------->
-        <header>
-            <nav class="menu">
-                <div>
-                    <a href="./index.html"><img class="logo" src="./Icon/logo.png" alt="Logo de la empresa" width="100" height="100"></a>
-                </div>
-                <div>
-                    <ul class="lista">
-                        <li><a href="./index.html">Inicio</a></li>
-                        <li><a href="./nosotros.html">Acerca de nosotros</a></li>
-                        <li><a href="./productos.html">Productos</a></li>
-                        <li><a href="./contacto.html">Contacto</a></li>
-                        <li><a href="./reseñas.html">Reseñas</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <form class="buscador" action="./productos.html" method="get">
-                        <input class="input_buscador" type="text" name="query" placeholder="Buscar productos...">
-                        <button class="boton_buscador" type="submit">Buscar</button>
-                    </form>
-                </div>
-                </div>
-                    <img class="carrito" src="./Icon/carrito-de-compras.png" alt="Carrito de compras" width="40" height="40">
-                </div>
-            </nav>
-        </header>
-        <!-------------------------- MAIN --------------------------------------->    
-        <main class="main_index">
-            <h1>Bienvenidos a mi Sitio Web</h1>
-            <h2>Proyecto Talento Tech</h2>
-            <h2>Curso: Front - End JS</h2>    
-            <section class="video-container">
-                <h3>Video 1</h3>
-                <video controls poster="./img/batmetal-head.gif" width="600" height="400">
-                <source src="./Video/Batmetal video.mp4" type="video/mp4">Tu navegador no soporta el elemento de video.</video>
-            </section>
-            <section class="texto_random">
-                <h3>Texto Random para rellenar la página</h3>
-                <section>
-                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Molestiae temporibus omnis recusandae veritatis, dicta quibusdam itaque. Itaque nihil reiciendis aliquid quibusdam dolore unde asperiores, sint similique, quidem ipsam ipsum repudiandae?
-                    Inventore doloremque nulla rerum quaerat omnis ducimus recusandae voluptatem a. Ad cupiditate voluptas dicta tempore sint, similique natus at quibusdam quis debitis sapiente, neque fugiat maxime mollitia ex quaerat nihil?</p>
-                </section>
-                <section>
-                    <strong>Este es un texto en negrita. </strong>
-                    <em>Este es un texto en cursiva. </em>
-                    <s>Esta es una línea tachada. </s> 
-                </section>
-                <section>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus optio ex suscipit deleniti laudantium rem molestias vel beatae ab officiis repellat, dolorum exercitationem accusantium tenetur voluptatum neque nobis, dolores ullam.
-                    Aperiam dolores quia cum molestias temporibus accusantium nostrum eum facere doloremque dignissimos? Ratione nemo vel culpa repellat a debitis suscipit delectus dolores quibusdam asperiores! Exercitationem, molestiae natus. Minus, autem totam?
-                    Totam voluptatum iste quibusdam excepturi modi neque assumenda debitis? Nam minus temporibus atque cum sapiente, aspernatur debitis doloremque consequatur corporis veritatis optio dignissimos ex totam tenetur odio repudiandae doloribus consequuntur.
-                    Ratione culpa architecto aperiam enim perferendis nam dignissimos, error sapiente facere, eligendi iusto excepturi nostrum praesentium numquam ipsam sint deserunt dicta possimus aspernatur ad est saepe? Aut a sequi magnam!
-                    Eius voluptate nesciunt itaque saepe molestias dolores placeat deleniti tempora minima natus facere, adipisci voluptatum! Reiciendis, aliquid necessitatibus laboriosam, sed ab commodi culpa cum perspiciatis laborum, provident quasi doloribus cupiditate!
-                    Tempore, optio! Maiores vel dolore nemo doloremque consequuntur, natus repellendus quibusdam incidunt, minus debitis vitae officiis quo eum at molestias non quidem animi tempore esse minima inventore nostrum mollitia illo.
-                    Ratione doloribus non praesentium assumenda vitae dolor deserunt soluta, vero quidem! Libero quidem iusto eos praesentium pariatur animi! Nobis, dolorem suscipit repellat nostrum iste sequi ea nam reprehenderit accusamus hic?
-                    Eaque esse officia illum incidunt architecto necessitatibus, tempore minima harum in voluptatum fuga animi saepe, praesentium aspernatur numquam, asperiores sit voluptatibus odit! Consequuntur eius maxime delectus voluptatem. Ipsa, non natus!
-                    Quod itaque doloremque dolores magni eaque sapiente iusto temporibus, impedit assumenda. Culpa iure error aspernatur deleniti officiis in eligendi veniam beatae nihil neque commodi, sit dolores libero ratione odio delectus!
-                    Temporibus id dolore voluptates amet vero aspernatur iusto ex atque placeat, ipsam cum reiciendis veniam dolores doloremque laudantium. Inventore magnam aliquid at. Neque unde veritatis ex amet vitae repellendus commodi.</p>  
-                </section>                    
-            </section>
-        </main>
-        <!------------------------- FOOTER ----------------------------------->
-        <footer class="pie">
+    <section class="container section-space" id="productos" aria-labelledby="titulo-productos">
+      <div class="catalog-heading">
+        <h2 id="titulo-productos">Productos</h2>
+        <div class="search-box">
+          <label for="buscar">Buscar productos</label>
+          <input id="buscar" class="form-control" type="search" placeholder="Ej. Windows" disabled>
+        </div>
+      </div>
+      <p id="estado-catalogo" role="status">Cargando productos…</p>
+      <button class="btn btn-outline-primary" type="button" id="reintentar" hidden>Volver a cargar</button>
+      <div id="lista-productos" class="product-list"></div>
+      <noscript><p>Activá JavaScript para ver el catálogo y usar el carrito.</p></noscript>
+    </section>
 
-            <div class="contenido_pie">
-                <!----- Mapa de ubicación y contacto ----->
-                <section class="ubication">
-                    <h3>Ubicación y Contacto</h3>
-                    <div style="background-color: #f0f0f0; width: 100%; height: 200px; display: flex; flex-direction: column; justify-content: center; align-items: center; border: 1px solid #ccc; margin-bottom: 15px; border-radius: 8px;">
-                    <p style="margin: 0; font-weight: bold; color: #333;">📍 Ver mapa interactivo</p>
-                    <p style="font-size: 12px; color: #666; margin: 5px 0 15px 0;">Haz clic abajo para abrir la ubicación exacta</p>
-                    <a href="https://www.google.com/maps/place/Teatro+Col%C3%B3n/@-34.601152,-58.3859027,17z/data=!3m2!4b1!5s0x95bccac6284ceaab:0x5562cbb7b6e050b6!4m6!3m5!1s0x95bccac630121623:0x53386f2ac88991a9!8m2!3d-34.601152!4d-58.3833278!16zL20vMGw2c3Y?entry=ttu&g_ep=EgoyMDI2MDkyOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" style="background-color: #4285F4; color: white; padding: 10px 20px; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 14px;">Abrir en Google Maps</a>
-                    </div>
-                    <p>Dirección: Cerrito 628, CABA</p>
-                    <p>Horario: Lunes a Viernes 9:00 - 18:00</p>
-                    <p>WhatsApp: +54 11 1234-5678</p>
-                </section>
+    <section class="section-space about" id="nosotros" aria-labelledby="titulo-nosotros">
+      <div class="container">
+        <h2 id="titulo-nosotros">Sobre el proyecto</h2>
+        <p>Esta tienda de demostración es el proyecto final del curso Front-End JS de Talento Tech.</p>
+      </div>
+    </section>
 
-                <section class="enlaces">
-                    <h3>Enlaces Rápidos</h3>
-                    <ul>
-                        <li><a href="./index.html">Inicio</a></li>
-                        <li><a href="./nosotros.html">Acerca de nosotros</a></li>
-                        <li><a href="./productos.html">Productos</a></li>
-                        <li><a href="./contacto.html">Contacto</a></li>
-                        <li><a href="./reseñas.html">Reseñas</a></li>
-                    </ul>
-                </section>
+    <section class="container section-space" id="resenas" aria-labelledby="titulo-resenas">
+      <h2 id="titulo-resenas">Reseñas de ejemplo</h2>
+      <div class="review-grid">
+        <figure><blockquote>«La licencia funcionó de veras.»</blockquote><figcaption>Martiniano</figcaption></figure>
+        <figure><blockquote>«Excelente atención al cliente y soporte rápido.»</blockquote><figcaption>María</figcaption></figure>
+        <figure><blockquote>«El proceso fue instantáneo y los precios son muy competitivos.»</blockquote><figcaption>Carlos</figcaption></figure>
+      </div>
+    </section>
 
-                <!----- Redes sociales ----->
-                <section class="redes">
-                    <h3>Redes Sociales</h3>
-                    <div class="imagenes">
-                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"><img src="./Icon/facebook.png" alt="Facebook"></a> 
-                        <a href="https://www.instagram.com/?hl=es-la" target="_blank" rel="noopener noreferrer"><img src="./Icon/instagram.png" alt="Instagram"></a>
-                        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><img src="./Icon/youtube.png" alt="YouTube"></a>
-                    </div>
-                </section>
-            </div>
-            <!----- Derechos reservados ----->
-            <div> 
-                <p>© 2026 Mi Sitio Web. Todos los derechos reservados.</p>
-            </div>
-        </footer>
-    </body>
+    <section class="section-space about" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="container contact-layout">
+        <div>
+          <h2 id="titulo-contacto">Contacto</h2>
+          <p>Mandanos tu consulta sobre el catálogo.</p>
+        </div>
+        <form id="form-contacto" class="contact-form" action="https://formspree.io/f/maewgqow" method="post">
+          <div>
+            <label for="nombre" class="form-label">Nombre</label>
+            <input class="form-control" id="nombre" name="name" autocomplete="name" required maxlength="100">
+          </div>
+          <div>
+            <label for="email" class="form-label">Correo electrónico</label>
+            <input class="form-control" id="email" name="_replyto" type="email" autocomplete="email" required>
+          </div>
+          <div>
+            <label for="mensaje" class="form-label">Mensaje</label>
+            <textarea class="form-control" id="mensaje" name="message" rows="5" required maxlength="2000"></textarea>
+          </div>
+          <input type="hidden" name="_language" value="es">
+          <button class="btn btn-primary" type="submit">Enviar consulta</button>
+        </form>
+      </div>
+    </section>
+  </main>
 
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <p>Diego Escobar · Talento Tech</p>
+      <a href="#inicio">Volver arriba</a>
+    </div>
+  </footer>
+
+  <dialog id="carrito" aria-labelledby="titulo-carrito">
+    <div class="cart-heading">
+      <h2 id="titulo-carrito">Tu carrito</h2>
+      <form method="dialog"><button class="btn btn-outline-secondary" type="submit">Cerrar</button></form>
+    </div>
+    <p id="carrito-vacio">Tu carrito está vacío.</p>
+    <ul id="items-carrito" class="cart-items"></ul>
+    <p class="cart-total">Total <output id="total-carrito">USD 0,00</output></p>
+    <button class="btn btn-primary" type="button" id="simular-compra">Simular compra</button>
+    <p id="estado-compra" role="status"></p>
+  </dialog>
+  <p id="estado-carrito" class="visually-hidden" role="status"></p>
+
+  <template id="tarjeta-producto">
+    <article class="card product-card">
+      <img class="card-img-top" alt="" width="240" height="180" loading="lazy">
+      <div class="card-body">
+        <h3 class="card-title"></h3>
+        <p class="product-description"></p>
+        <p class="product-price"></p>
+        <button class="btn btn-primary" type="button">Agregar al carrito</button>
+      </div>
+    </article>
+  </template>
+  <template id="fila-carrito">
+    <li class="cart-item">
+      <div><h3></h3><p class="unit-price"></p></div>
+      <div class="cart-controls">
+        <label>Cantidad <input type="number" class="form-control" min="1" max="99" step="1" required></label>
+        <button class="btn btn-outline-secondary" type="button">Quitar</button>
+      </div>
+      <p class="line-total"></p>
+    </li>
+  </template>
+</body>
 </html>
-
