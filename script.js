@@ -97,7 +97,7 @@ function crearElementosCompartidos() {
         <a class="marca" href="./index.html">Licencia Digital</a>
         <ul>${enlaces}</ul>
         <button class="boton-carrito" id="abrir-carrito" type="button">
-            <img src="./icon/carrito-de-compras.png" alt="" width="21" height="21">
+            <img src="./Icon/carrito-de-compras.png" alt="" width="21" height="21">
             <span>Carrito</span>
             <span class="contador-carrito" id="contador">0</span>
         </button>
@@ -135,12 +135,12 @@ porId("pie").innerHTML = `
             <ul class="redes-footer">
             <li>
                 <a href="https://www.instagram.com"  target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                <img src="./icon/instagram.png" alt="" width="22" height="22">
+                <img src="./Icon/instagram.png" alt="" width="22" height="22">
                 </a>
             </li>
             <li>
                 <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-                <img src="./icon/facebook.png" alt="" width="22" height="22">
+                <img src="./Icon/facebook.png" alt="" width="22" height="22">
                 </a>
             </li>
             </ul>
@@ -153,11 +153,11 @@ porId("pie").innerHTML = `
         </div>
     </div>
    <a class="whatsapp-flotante"
-        href="https://wa.me/"
+        href="https://wa.me/1234567890"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Escribir por WhatsApp (abre en otra pestaña)">
-        <img src="./icon/whatsapp.png" alt="" width="32" height="32">
+        <img src="./Icon/whatsapp.png" alt="" width="32" height="32">
     </a>
   `;
 
