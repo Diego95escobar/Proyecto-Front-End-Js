@@ -1,0 +1,74 @@
+[
+  {
+    "id": "windows-10",
+    "nombre": "Windows 10 Pro OEM",
+    "categoria": "Sistemas operativos",
+    "descripcion": "Edición Pro para equipos compatibles. Revisá el estado de soporte antes de elegirla.",
+    "licencia": "OEM · 1 PC",
+    "precioCentavos": 1699,
+    "portada": "Windows 10"
+  },
+  {
+    "id": "windows-11",
+    "nombre": "Windows 11 Pro",
+    "categoria": "Sistemas operativos",
+    "descripcion": "Edición profesional con cifrado BitLocker y herramientas de administración.",
+    "licencia": "Licencia digital · 1 PC",
+    "precioCentavos": 2499,
+    "portada": "Windows 11"
+  },
+  {
+    "id": "office-hogar",
+    "nombre": "Office Hogar 2024",
+    "categoria": "Ofimática",
+    "descripcion": "Word, Excel, PowerPoint y OneNote para tareas personales y de estudio.",
+    "licencia": "Compra única · 1 PC o Mac",
+    "precioCentavos": 4499,
+    "portada": "Office Hogar"
+  },
+  {
+    "id": "office-empresas",
+    "nombre": "Office Hogar y Empresas 2024",
+    "categoria": "Ofimática",
+    "descripcion": "Aplicaciones de oficina que incluyen Outlook para gestionar el correo.",
+    "licencia": "Compra única · 1 PC o Mac",
+    "precioCentavos": 6499,
+    "portada": "Office Empresas"
+  },
+  {
+    "id": "microsoft-365",
+    "nombre": "Microsoft 365 Personal",
+    "categoria": "Ofimática",
+    "descripcion": "Aplicaciones de Microsoft 365 y almacenamiento en la nube para una persona.",
+    "licencia": "Suscripción de ejemplo · 12 meses",
+    "precioCentavos": 3999,
+    "portada": "Microsoft 365"
+  },
+  {
+    "id": "eset",
+    "nombre": "ESET HOME Security Essential",
+    "categoria": "Seguridad",
+    "descripcion": "Herramientas de protección para el equipo y la navegación cotidiana.",
+    "licencia": "Suscripción de ejemplo · 1 dispositivo",
+    "precioCentavos": 2199,
+    "portada": "ESET HOME"
+  },
+  {
+    "id": "bitdefender",
+    "nombre": "Bitdefender Total Security",
+    "categoria": "Seguridad",
+    "descripcion": "Protección para varios dispositivos, con funciones según la plataforma.",
+    "licencia": "Suscripción de ejemplo · 5 dispositivos",
+    "precioCentavos": 3199,
+    "portada": "Bitdefender"
+  },
+  {
+    "id": "coreldraw",
+    "nombre": "CorelDRAW Standard",
+    "categoria": "Diseño",
+    "descripcion": "Herramientas para ilustración vectorial y composición de piezas gráficas.",
+    "licencia": "Licencia de ejemplo · Windows",
+    "precioCentavos": 8999,
+    "portada": "CorelDRAW"
+  }
+]
